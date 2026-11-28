@@ -4,8 +4,8 @@
 
 ## Install
 
-From a GitHub repo (after pushing this folder):
-    claude plugin marketplace add <github-user>/video-toolkit-plugin
+From GitHub:
+    claude plugin marketplace add karanam-abhishek/video-toolkit
     claude plugin install video-toolkit@video-toolkit
 
 From a local folder or unzipped copy:
