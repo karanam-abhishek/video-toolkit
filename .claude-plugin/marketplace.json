@@ -1,0 +1,11 @@
+{
+  "name": "video-toolkit",
+  "owner": { "name": "Purna Chandra Rao" },
+  "plugins": [
+    {
+      "name": "video-toolkit",
+      "source": "./",
+      "description": "All-in-one video toolkit: 27 video skills and the /video-new, /video-setup and /video-ship commands."
+    }
+  ]
+}

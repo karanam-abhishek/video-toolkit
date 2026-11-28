@@ -1,0 +1,7 @@
+{
+  "name": "video-toolkit",
+  "version": "1.0.0",
+  "description": "All-in-one video toolkit: HyperFrames (HTML to MP4) compositions, animation, captions, motion graphics, music videos, slideshows, launch and explainer videos, plus the narrated video-studio pipeline (voice-over, word timing, mixing, mastering) and /brag.",
+  "author": { "name": "Purna Chandra Rao" },
+  "keywords": ["video", "hyperframes", "voiceover", "captions", "motion-graphics"]
+}
